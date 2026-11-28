@@ -1,0 +1,18 @@
+name: Documentation
+description: README, user guide, API reference, docstrings, this organisation's guides
+labels: [documentation]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is missing, wrong or unclear?
+      description: Page, file or function, if known.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched the existing issues and this is not a duplicate.
+          required: true

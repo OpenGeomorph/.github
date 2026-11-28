@@ -1,0 +1,42 @@
+name: Design decision
+description: A question with more than one defensible answer, to be decided before work starts
+labels: [decision]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: The decision to be made, as one question.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why the question comes up, the constraints, and what existing code or the literature does.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options
+      description: Each option with its trade-offs.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Optional. Which option you would choose, and why.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched the existing issues and this is not a duplicate.
+          required: true
+  - type: markdown
+    attributes:
+      value: >-
+        Once decided, the outcome is recorded as an ADR in `docs/adr/` and this issue is closed
+        with a link to it.

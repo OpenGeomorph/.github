@@ -1,0 +1,38 @@
+name: Bug report
+description: Wrong results, broken file or format handling, crashes
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened, what did you expect?
+      description: File and line, if known.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How to reproduce
+      description: A short code snippet or a small input file.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output or traceback
+      description: Paste it here; it is formatted as code automatically.
+      render: shell
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Package version, language version (Python, R …) and operating system.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched the existing issues and this is not a duplicate.
+          required: true

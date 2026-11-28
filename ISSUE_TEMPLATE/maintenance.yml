@@ -1,0 +1,36 @@
+name: Maintenance
+description: Tests, CI, tooling, dependencies, refactoring
+labels: [chore]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Tests
+        - CI
+        - Tooling (formatting, linting, type checking)
+        - Dependencies
+        - Refactoring (no change in behaviour)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What and why
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: Relevant errors or log excerpts, if any.
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched the existing issues and this is not a duplicate.
+          required: true
