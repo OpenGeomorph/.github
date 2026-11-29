@@ -5,7 +5,7 @@
 Please do not report security vulnerabilities through public issues, discussions or pull requests.
 
 Report them privately through GitHub instead: open the affected repository, go to **Security**, then
-**Report a vulnerability**. If you cannot use GitHub's private reporting, send an email to dhandy1@uni-koeln.de.
+**Report a vulnerability**. If you cannot use GitHub's private reporting, send an email to d.handy@uni-koeln.de.
 
 Include as much information as you can: the affected version, the steps to reproduce, and the impact you expect.
 We will respond as soon as we can.
